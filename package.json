@@ -3,6 +3,6 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "build": "echo SECRET_SHA=$(printf %s \"$REPRO_SECRET\" | shasum -a 256) && mkdir -p dist && echo hi > dist/index.html"
+    "build": "echo SECRET_SHA=$(printf %s \"$REPRO_SECRET\" | shasum -a 256) && mkdir -p dist && echo hi > dist/index.html"
   }
 }
